@@ -14,6 +14,8 @@
 /data/*.db
 /data/*.db-wal
 /data/*.db-shm
+# Pengecualian: DB hasil sync dikomit agar deploy (Vercel) tidak perlu mengunduh ulang
+!/data/casnmap.db
 
 # env
 .env
