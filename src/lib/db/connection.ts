@@ -35,7 +35,16 @@ export function getDefaultDatabasePath(): string {
   if (process.env.DATABASE_PATH) {
     return path.resolve(process.env.DATABASE_PATH);
   }
-  return path.join(process.cwd(), "data", "casnmap.db");
+  const bundled = path.join(process.cwd(), "data", "casnmap.db");
+  // Vercel: filesystem read-only kecuali /tmp, jadi salin DB hasil build ke sana.
+  if (process.env.VERCEL) {
+    const tmp = path.join("/tmp", "casnmap.db");
+    if (!fs.existsSync(tmp) && fs.existsSync(bundled)) {
+      fs.copyFileSync(bundled, tmp);
+    }
+    return tmp;
+  }
+  return bundled;
 }
 
 function applySafeMigrations(db: SqliteDatabase): void {
