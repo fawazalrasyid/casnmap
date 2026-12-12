@@ -67,20 +67,34 @@
 
 ---
 
-## Prasyarat
+## Cara Paling Mudah untuk Pemula (Tanpa Coding — Cukup Klik 2x)
 
-- **Node.js `>= 22.13`** (wajib karena menggunakan modul bawaan `node:sqlite` dengan R-Tree & FTS5)
-- **npm `>= 10`**
+Tidak perlu paham pemrograman atau mengetik perintah apa pun. Cukup lakukan **3 langkah** ini di laptop/PC Anda:
 
-Cek versi Node.js Anda:
-```bash
-node -v
-# Contoh output: v22.19.0
-```
+### Langkah 1 — Install Node.js (Cukup 1x di awal)
+1. Buka **[https://nodejs.org](https://nodejs.org/)** lalu klik tombol download versi **LTS (versi 22 atau terbaru)**.
+2. Klik 2x file yang terunduh, lalu klik **Next → Next → Install → Finish** (sama seperti menginstall aplikasi biasa).
+
+### Langkah 2 — Download Aplikasi Ini
+1. Di halaman GitHub ini, klik tombol hijau **`<> Code`** di kanan atas, lalu pilih **`Download ZIP`**.
+   *(Atau langsung klik tautan ini: **[Download ZIP CASNMap](https://github.com/hayodavis/casnmap/archive/refs/heads/main.zip)**)*
+2. Klik kanan file `.zip` yang terunduh → pilih **`Extract All...`** (Ekstrak semua) → buka folder hasil ekstraknya.
+
+### Langkah 3 — Klik 2x File Peluncur
+- **Pengguna Windows:** Klik 2x file **`MULAI-WINDOWS.bat`**.
+- **Pengguna Mac:** Klik kanan file **`MULAI-MAC-LINUX.command`** → pilih **Open** *(jika muncul peringatan keamanan macOS, klik Open lagi)*.
+
+Tunggu sekitar 1–2 menit saat pertama kali dibuka (aplikasi otomatis mengunduh komponen dan menarik 30.000+ data formasi resmi BKN). Setelah selesai, **browser akan terbuka otomatis ke CASNMap**!
+
+> **Catatan Penting:**
+> - **Jangan tutup** jendela hitam kecil yang muncul selama Anda menggunakan CASNMap. Jika sudah selesai memakai, cukup tutup jendela hitam tersebut.
+> - Di lain hari saat ingin membuka lagi, cukup **klik 2x `MULAI-WINDOWS.bat`** — langsung terbuka dalam beberapa detik tanpa perlu install ulang.
 
 ---
 
-## Cara Menjalankan di Lokal (Cepat — 1 Menit)
+## Cara Menjalankan untuk Developer (Git & CLI)
+
+Prasyarat: **Node.js `>= 22.13`** (menggunakan modul bawaan `node:sqlite` dengan R-Tree & FTS5) dan **npm `>= 10`**.
 
 ### 1. Clone repository & install dependensi
 ```bash
